@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.local
+
+# Plugin runtime state (broker sockets, job logs)
+/tmp/

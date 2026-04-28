@@ -1,0 +1,13 @@
+{
+  "name": "gemini-plugin-cc",
+  "owner": {
+    "name": "Local"
+  },
+  "plugins": [
+    {
+      "name": "gemini",
+      "source": "./plugins/gemini",
+      "description": "Use Gemini from Claude Code to review code or delegate tasks via ACP."
+    }
+  ]
+}
